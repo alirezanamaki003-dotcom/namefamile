@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: alirez-namefamile
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    autoDeploy: false
